@@ -1,0 +1,52 @@
+<!-- experiment.html -->
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ცდა - ჰომეოსტაზი</title>
+<link rel="stylesheet" href="style/style.css">
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<button class="menu-toggle">☰</button>
+<nav>
+<a href="index.html">მთავარი</a>
+<a href="about.html">ჰომეოსტაზი</a>
+<a href="experiment.html">ცდა</a>
+</nav>
+</header>
+
+<div class="container">
+<h1 style="text-align:center;">ინტერაქტიული ცდა</h1>
+
+<div class="card experiment-box">
+
+<div class="human">
+<img src="image/body.png" id="body">
+
+<p id="status">ნორმა</p>
+<h2 id="tempValue">36.6°C</h2>
+
+<div class="temp-bar">
+    <div class="temp-bar-inner" id="tempBar"></div>
+</div>
+
+<button onclick="increaseTemp()">🔥 გათბობა</button>
+<button onclick="decreaseTemp()">❄️ გაცივება</button>
+<button onclick="regulateTemp()">⚖️ რეგულაცია</button>
+</div>
+
+<div class="side-info">
+<h3>რა ხდება?</h3>
+<p id="info">დააჭირე ღილაკებს და დააკვირდი ორგანიზმის რეაქციას</p>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
